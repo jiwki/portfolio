@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the site scale properly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jiwon Kim — Portfolio</title>
+
+  <!-- Font: Unbounded (Light 300, Regular 400, Medium 500) from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- All the styling lives in this one file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION (copy of this is on every page) ===== -->
+  <nav class="nav">
+    <!-- Star button = home -->
+    <a class="nav-pill nav-pill--star" href="index.html" aria-label="Home" aria-current="page">
+      <img src="images/star-button.svg" alt="">
+    </a>
+    <a class="nav-pill nav-pill--work" href="work.html">work</a>
+    <a class="nav-pill nav-pill--about" href="about.html">about me</a>
+  </nav>
+
+  <!-- ===== LANDING PAGE CONTENT ===== -->
+  <main>
+    <!-- The typing animation (js/main.js) cycles through phrases here.
+         To change the phrases, edit the list at the top of js/main.js. -->
+    <h1 class="hero-title"><span class="typed-text">hi my name is jiwon!</span><span class="typing-cursor" aria-hidden="true"></span></h1>
+
+    <!-- Hero image will go here later -->
+  </main>
+
+  <!-- Motion (headline drop-in + button bounce) -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

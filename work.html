@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Jiwon Kim</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav">
+    <a class="nav-pill nav-pill--star" href="index.html" aria-label="Home">
+      <img src="images/star-button.svg" alt="">
+    </a>
+    <a class="nav-pill nav-pill--work" href="work.html" aria-current="page">work</a>
+    <a class="nav-pill nav-pill--about" href="about.html">about me</a>
+  </nav>
+
+  <!-- ===== PROJECT LIST =====
+       To add a project: copy one <article> block and paste it below.
+       Add the class "project--flipped" to every second one so they alternate. -->
+  <main class="projects">
+
+    <!-- Project 1: image left, text right -->
+    <article class="project">
+      <!-- Placeholder box. Later, replace with:
+           <img class="project-image" src="images/your-image.jpg" alt="Describe the image"> -->
+      <div class="project-image"></div>
+      <div class="project-text">
+        <h2 class="project-title">Project 1</h2>
+        <p class="project-description">project description and info here! yapa yapa</p>
+      </div>
+    </article>
+
+    <!-- Project 2: text left, image right (flipped) -->
+    <article class="project project--flipped">
+      <div class="project-text">
+        <h2 class="project-title">Project 2</h2>
+        <p class="project-description">project description and info here! yapa yapa</p>
+      </div>
+      <div class="project-image"></div>
+    </article>
+
+  </main>
+
+  <!-- Motion (button bounce) -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
